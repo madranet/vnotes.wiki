@@ -2,6 +2,8 @@
 
 Execute a shell command. `?Result` = Optional return, so need to handle possibility of error:
 
+_Example:_
+
 ```v
 os.exec("ls -al") or { panic(err) }
 ```

@@ -1,5 +1,5 @@
 * Module: os  
- ** subheading  
+ ** Access files and folders. Run shell commands.
   *** base_dir(path string) string  
   *** cache_dir() string  
   *** chdir(path string)  

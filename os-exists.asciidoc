@@ -1,3 +1,5 @@
+`os.exists(path string) bool`
+
 Check whether a file exists:
 
 ```v

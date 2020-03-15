@@ -1,0 +1,6 @@
+Execute a shell command. `?` = Optional return so need to handle error:
+
+```v
+os.exec("ls -al") or { panic(err) }
+```
+

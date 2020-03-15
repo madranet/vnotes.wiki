@@ -1,4 +1,6 @@
-Execute a shell command. `?` = Optional return so need to handle error:
+`os.exec(cmd string) ?Result`
+
+Execute a shell command. `?Result` = Optional return, so need to handle possibility of error:
 
 ```v
 os.exec("ls -al") or { panic(err) }

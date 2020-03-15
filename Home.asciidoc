@@ -48,7 +48,7 @@
   *** posix_get_error_msg(code int) string  
   *** read_bytes(path string) ?[]byte  
   *** read_file(path string) ?string  
-  *** read_lines(path string) ?[]string  
+  *** link:read_lines[read_lines(path string) ?[\]string] 
   *** realpath(fpath string) string  
   *** resource_abs_path(path string) string  
   *** rm(path string)  

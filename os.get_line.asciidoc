@@ -1,0 +1,11 @@
+`get_line() string`
+
+Read in user input and assign it to a variable.
+
+_Example:_
+```v
+userinput := os.get_line()
+
+//add trim_space() to cleanup trailing spaces in the input
+userinput := os.get_line().trim_space()
+```

@@ -2,8 +2,9 @@
 
 Check whether a file exists:
 
+_Example:_
 ```v
-if os.exists("somefile.txt") 
+if os.exists("/path/to/somefile.txt") 
 {
 //do stuff with file
 }

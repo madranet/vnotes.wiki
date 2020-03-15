@@ -1,0 +1,8 @@
+Check whether a file exists:
+
+```v
+if os.exists("somefile.txt") 
+{
+//do stuff with file
+}
+```

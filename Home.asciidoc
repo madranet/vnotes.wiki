@@ -10,7 +10,7 @@
   *** create(path string) ?File  
   *** dir(path string) string  
   *** environ() map[string]string  
-  *** exec(cmd string) ?Result  
+  *** link:os-exec [exec(cmd string) ?Result]  
   *** executable() string  
   *** link:os-exists[exists(path string) bool]  
   *** ext(path string) string  
